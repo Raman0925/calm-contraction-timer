@@ -39,7 +39,7 @@
     "react-native-iap": "^17.4.1",
     "react-native-mmkv": "^4.3.2",
     "react-native-nitro-modules": "^0.37.2",
-    "react-native-notify-kit": "^10.10.1",
+    "react-native-notify-kit": "^10.10.2",
     "react-native-paper": "^5.15.5",
     "react-native-safe-area-context": "^5.11.1",
     "react-native-screens": "^4.30.1",
