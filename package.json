@@ -32,7 +32,7 @@
     "react": "19.3.0",
     "react-i18next": "^18.0.3",
     "react-native": "0.88.1",
-    "react-native-blob-util": "^1.1.1",
+    "react-native-blob-util": "^1.2.0",
     "react-native-gifted-charts": "^1.4.83",
     "react-native-google-mobile-ads": "^17.4.0",
     "react-native-haptic-feedback": "^3.0.0",
